@@ -6,7 +6,7 @@ Depends: R (>= 2.6.2)
 Imports: limma, rggobi, RGtk2
 Suggests: cairoDevice
 Description: explore and analyze *omics data with R and GGobi 
-Maintainer: Michael Lawrence <michafla@gene.com>
+Maintainer: Michael Lawrence <lawremi@gmail.com>
 License: GPL-2
 URL: http://www.metnetdb.org/MetNet_exploRase.htm
 biocViews: Visualization,Microarray,GUI
